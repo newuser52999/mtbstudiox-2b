@@ -5,3 +5,8 @@ add_executable(stage_preset_test tests/stage_preset_test.cpp)
 target_include_directories(stage_preset_test PRIVATE include)
 target_compile_features(stage_preset_test PRIVATE cxx_std_14)
 add_test(NAME stage_preset_test COMMAND stage_preset_test)
+
+add_executable(stage_preset_catalog_test tests/stage_preset_catalog_test.cpp)
+target_include_directories(stage_preset_catalog_test PRIVATE include)
+target_compile_features(stage_preset_catalog_test PRIVATE cxx_std_14)
+add_test(NAME stage_preset_catalog_test COMMAND stage_preset_catalog_test)
