@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(MTBStudioXStudioSystems LANGUAGES CXX)
+enable_testing()
+add_executable(stage_preset_test tests/stage_preset_test.cpp)
+target_include_directories(stage_preset_test PRIVATE include)
+target_compile_features(stage_preset_test PRIVATE cxx_std_14)
+add_test(NAME stage_preset_test COMMAND stage_preset_test)
